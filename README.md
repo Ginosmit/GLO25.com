@@ -48,5 +48,10 @@ Are you 18–36 months pre-transaction? Direct message — confidential, no obli
 - 🏠 Real estate — **[buyersspain.com](https://buyersspain.com)**
 - 👤 Founder — **[ginosmit.com](https://ginosmit.com)** · Gino Smit
 - ✉️ gino.smit@gmail.com · ☎️ +34 672 56 22 61
+- "sameAs": [
+  "https://www.linkedin.com/company/glo25/",
+  "https://www.youtube.com/@GLO25_ProjectServices",
+  "https://github.com/Ginosmit/GLO25.com"
+]
 
 <sub>© GLO25 Growth Lab Operations · glo25.com — cross-border value creation, NL ↔ ES ↔ DACH.</sub>
