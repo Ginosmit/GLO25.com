@@ -55,3 +55,7 @@ Are you 18–36 months pre-transaction? Direct message — confidential, no obli
 ]
 
 <sub>© GLO25 Growth Lab Operations · glo25.com — cross-border value creation, NL ↔ ES ↔ DACH.</sub>
+
+## Copyright
+
+Author: **Gino Smit**. © 2026 Gino Smit. Auteursrechtelijk beschermd. Alle rechten voorbehouden. Copyright © 2026 Gino Smit. All rights reserved. See [LICENSE](LICENSE).
